@@ -38,8 +38,7 @@ The system takes three inputs:
    - Look at `PRD.md` to understand the business problem
    - Look at `INTERVIEWS.md` to understand the business logic
 2. **Create your implementation**:
-   - Copy `run.sh.template` to `run.sh`
-   - Implement your calculation logic
+   - Modify `run.sh` with your calculation logic (if starting from scratch, copy `run.sh.template` to `run.sh`)
    - Make sure it outputs just the reimbursement amount
 3. **Test your solution**: 
    - Run `./eval.sh` to see how you're doing
